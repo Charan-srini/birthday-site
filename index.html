@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body {
+       margin: 0;
+       font-family: Georgia, serif;
+       background: linear-gradient(180deg, #fff4f6, #fdebed);
+        color: #3a3a3a;
+}
+
+
+.page {
+  max-width: 740px;
+  margin: 60px auto;
+  padding: 50px 25px;
+  text-align: center;
+  background: #fffdfc;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(180, 120, 120, 0.15);
+  animation: fadeIn 1.2s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+
+    .page::before,
+    .page::after {
+      content: "";
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      background: radial-gradient(circle, rgba(200,220,255,0.4), transparent 70%);
+      z-index: 0;
+    }
+
+    .page::before {
+      top: -80px;
+      left: -80px;
+    }
+
+    .page::after {
+      bottom: -80px;
+      right: -80px;
+    }
+
+    h1, .name, .subtitle, .divider, .message,
+    .photos, .quote, .sign, .heart, .tap, .hidden {
+      position: relative;
+      z-index: 1;
+    }
+
+    .name {
+      font-size: 1.05em;
+      color: #888;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-weight: normal;
+      font-size: 2.35em;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: #777;
+      margin-bottom: 30px;
+      font-size: 0.95em;
+    }
+
+    .divider {
+      width: 70px;
+      height: 2px;
+      background: linear-gradient(to right, transparent, #cfcfcf, transparent);
+      margin: 30px auto 45px;
+    }
+
+    .message {
+      font-size: 1.1em;
+      line-height: 1.9;
+      margin-bottom: 50px;
+    }
+
+    .photos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    .photos img {
+      width: 100%;
+      border-radius: 14px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .photos img:hover {
+      transform: translateY(-4px) scale(1.04);
+      box-shadow: 0 14px 28px rgba(0,0,0,0.15);
+    }
+
+    .tap {
+      margin: 35px 0 15px;
+      font-size: 0.9em;
+      color: #888;
+      cursor: pointer;
+    }
+
+    .hidden {
+      display: none;
+      font-size: 1.05em;
+      line-height: 1.8;
+      color: #444;
+      margin-bottom: 40px;
+    }
+
+    .quote {
+      font-style: italic;
+      color: #555;
+      margin-bottom: 40px;
+    }
+
+    .sign {
+      color: #666;
+      font-size: 0.95em;
+    }
+
+    .heart {
+      margin-top: 45px;
+      font-size: 18px;
+      color: #c8a4a4;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+      100% { transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+
+  <script>
+    function showMessage() {
+      document.getElementById("hiddenMessage").style.display = "block";
+      document.getElementById("tapText").style.display = "none";
+    }
+  </script>
+</head>
+
+<body>
+
+  <div class="page">
+
+    <!-- SOFT NAME -->
+    <div class="name">for Sahasra Srinidhi♥️✨</div>
+
+    <h1>Happy Birthday Sahasra❤️</h1>
+    <div class="subtitle">This little page is just for you</div>
+
+    <div class="divider"></div>
+
+    <div class="message">
+      I was thinking about how to wish you today,<br>
+      and I felt words alone weren’t enough.<br><br>
+
+      So I made this small page —<br>
+      not to be fancy, but to be sincere.<br><br>
+
+      I hope today brings you the same warmth<br>
+      you bring into the lives of people around you.<br>
+      Happy Birthday Sahasra💌✨
+    </div>
+
+    <div class="photos">
+      <img src="photo4.jpg">
+      <img src="photo3.jpg">
+      <img src="photo9.jpg">
+    </div>
+
+    <!-- TAP TO REVEAL -->
+    <div id="tapText" class="tap" onclick="showMessage()">
+      tap here for a small note ✨
+    </div>
+
+    <div id="hiddenMessage" class="hidden">
+      I don’t know if I say this enough,<br>
+      but your presence genuinely makes days feel lighter.<br>
+      I hope this year brings you reasons to smile often 😊
+    </div>
+
+    <div class="quote">
+      “Some people quietly make days better.”
+    </div>
+
+    <div class="sign">
+      Wishing you a beautiful year ahead. May all your dreams come true🤞<br>
+      — From someone who cares and loves
+    </div>
+
+    <div class="heart">♥</div>
+  </div>
+
+</body>
+</html>
